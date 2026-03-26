@@ -94,8 +94,3 @@ Telemetry Event
 | 12 | **PRESCIENT** | Proactive Alerts — predicts days-to-failure for each component, generates advance warnings | Degradation Trend Analysis + Ollama |
 | 13 | **TECH COPILOT** | Mechanic Assistant — delivers diagnostic predictions, torque specs, and repair steps via chat & voice | Ollama (llama3.2:1b) + Sarvam AI TTS |
 
----
-
-## License
-
-MIT
