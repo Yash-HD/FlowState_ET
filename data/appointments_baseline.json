@@ -1,0 +1,131 @@
+[
+  {
+    "id": "APT-002",
+    "vin": "VIN004MAHSCOR01C",
+    "owner_name": "Deepa Nair",
+    "model": "Mahindra Scorpio-N",
+    "service_center": "AutoCare Chennai",
+    "type": "emergency",
+    "status": "in_progress",
+    "scheduled_date": "2026-02-21",
+    "scheduled_time": "10:30",
+    "bay": "Bay 3",
+    "technician_id": "TECH-004",
+    "services": [
+      "Full Engine Diagnostics",
+      "Coolant System Flush",
+      "Battery Test"
+    ],
+    "estimated_duration_min": 180,
+    "parts_required": [
+      "Coolant Thermostat",
+      "Battery Terminal Clamp",
+      "EVAP Canister"
+    ],
+    "created_by": "GUARDIAN",
+    "created_at": "2026-02-21T08:15:00Z",
+    "notes": "Multiple DTCs. GUARDIAN crisis dispatch — engine overheating risk."
+  },
+  {
+    "id": "APT-003",
+    "vin": "VIN006MAHBOLR01D",
+    "owner_name": "Sunita Devi",
+    "model": "Mahindra Bolero",
+    "service_center": "AutoCare Delhi",
+    "type": "emergency",
+    "status": "in_progress",
+    "scheduled_date": "2026-02-23",
+    "scheduled_time": "08:00",
+    "bay": "Bay 2",
+    "technician_id": "TECH-002",
+    "services": [
+      "Complete Engine Overhaul",
+      "Cooling System Repair",
+      "Brake Replacement"
+    ],
+    "estimated_duration_min": 360,
+    "parts_required": [
+      "Brake Pad Set",
+      "Radiator Assembly",
+      "Oil Filter",
+      "Engine Oil 5L"
+    ],
+    "created_by": "GUARDIAN",
+    "created_at": "2026-02-19T16:45:00Z",
+    "notes": "Health score 28 — CRITICAL. 4 active DTCs. Overdue service by 8 months."
+  },
+  {
+    "id": "APT-004",
+    "vin": "VIN003HEROXPLS01",
+    "owner_name": "Amit Kumar",
+    "model": "Hero Xpulse 200",
+    "service_center": "Hero Hub Jaipur",
+    "type": "predictive",
+    "status": "completed",
+    "scheduled_date": "2026-02-18",
+    "scheduled_time": "14:00",
+    "bay": "Bay 1",
+    "technician_id": "TECH-005",
+    "services": [
+      "Fuel System Lean Check (P0171)",
+      "Oil Change"
+    ],
+    "estimated_duration_min": 90,
+    "parts_required": [
+      "Fuel Injector Cleaner",
+      "Engine Oil 1L"
+    ],
+    "created_by": "VIRA",
+    "created_at": "2026-02-16T10:20:00Z",
+    "notes": "Owner booked via VIRA voice. Lean condition resolved — fuel injector cleaned."
+  },
+  {
+    "id": "APT-PAST-001",
+    "vin": "VIN001MAHXUV700A",
+    "owner_name": "Rahul Sharma",
+    "model": "Mahindra XUV700",
+    "service_center": "AutoCare Delhi",
+    "type": "preventive",
+    "status": "completed",
+    "scheduled_date": "2025-12-15",
+    "scheduled_time": "10:00",
+    "bay": "Bay 2",
+    "technician_id": "TECH-001",
+    "services": [
+      "Full Vehicle Inspection",
+      "Oil & Filter Change",
+      "Brake Fluid Top-Up"
+    ],
+    "estimated_duration_min": 90,
+    "parts_required": [
+      "Engine Oil 5L",
+      "Oil Filter",
+      "Brake Fluid 500ml"
+    ],
+    "created_by": "VIRA",
+    "created_at": "2025-12-13T11:00:00Z",
+    "notes": "15,000 km scheduled service. All systems checked — no issues found."
+  },
+  {
+    "id": "APT-PAST-002",
+    "vin": "VIN001MAHXUV700A",
+    "owner_name": "Rahul Sharma",
+    "model": "Mahindra XUV700",
+    "service_center": "AutoCare Delhi",
+    "type": "predictive",
+    "status": "completed",
+    "scheduled_date": "2026-01-28",
+    "scheduled_time": "14:30",
+    "bay": "Bay 1",
+    "technician_id": "TECH-002",
+    "services": [
+      "Battery Health Check",
+      "Tyre Rotation & Balancing"
+    ],
+    "estimated_duration_min": 60,
+    "parts_required": [],
+    "created_by": "COGNOS",
+    "created_at": "2026-01-26T09:30:00Z",
+    "notes": "COGNOS flagged low battery voltage trend. Battery tested healthy after terminal cleaning."
+  }
+]

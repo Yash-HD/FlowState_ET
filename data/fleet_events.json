@@ -1,0 +1,80 @@
+[
+    {
+        "id": "FE-001",
+        "type": "pattern",
+        "severity": "critical",
+        "title": "Engine Cooling System — Batch #882",
+        "description": "High probability of coolant system failure across Rajasthan Region. Thermal sensor drift detected in pre-production batch.",
+        "affected_vins": [
+            "VIN001MAHXUV700A",
+            "VIN004MAHSCOR01C",
+            "VIN006MAHBOLR01D"
+        ],
+        "affected_count": 42,
+        "region": "North",
+        "confidence": 0.92,
+        "agent": "FLEET",
+        "capa_id": "CAPA-2024-A",
+        "created_at": "2026-02-18T06:00:00Z"
+    },
+    {
+        "id": "FE-002",
+        "type": "pattern",
+        "severity": "warning",
+        "title": "Transmission Fluid Pressure — VIN Group 4A-Z",
+        "description": "Micro-leaks detected in pre-production batch. Warranty risk rising. Affects Scorpio-N and XUV700 models in South zone.",
+        "affected_vins": [
+            "VIN004MAHSCOR01C"
+        ],
+        "affected_count": 18,
+        "region": "South",
+        "confidence": 0.65,
+        "agent": "FLEET",
+        "capa_id": null,
+        "created_at": "2026-02-19T10:30:00Z"
+    },
+    {
+        "id": "FE-003",
+        "type": "recall_candidate",
+        "severity": "warning",
+        "title": "Rear Brake Caliper — Zone 4 Recall",
+        "description": "CAPA investigation in progress. Brake caliper corrosion detected in coastal regions. 80% deployment of fix.",
+        "affected_vins": [],
+        "affected_count": 156,
+        "region": "South",
+        "confidence": 0.80,
+        "agent": "FLEET",
+        "capa_id": "CAPA-2024-A",
+        "created_at": "2026-02-15T08:00:00Z"
+    },
+    {
+        "id": "FE-004",
+        "type": "ota_issue",
+        "severity": "info",
+        "title": "Infotainment Latency — OTA Update v2.4",
+        "description": "User reports correlating with high cabin temp in southern zones. Infotainment module latency increasing post-OTA.",
+        "affected_vins": [
+            "VIN008MAHXUV3001"
+        ],
+        "affected_count": 89,
+        "region": "South",
+        "confidence": 0.34,
+        "agent": "FLEET",
+        "capa_id": "CAPA-2024-B",
+        "created_at": "2026-02-20T14:00:00Z"
+    },
+    {
+        "id": "FE-005",
+        "type": "supply_chain",
+        "severity": "critical",
+        "title": "Radiator Assembly Stockout — North Region",
+        "description": "Only 2 units remaining across North hubs. Predicted failure spike in 48h based on fleet telemetry.",
+        "affected_vins": [],
+        "affected_count": 0,
+        "region": "North",
+        "confidence": 0.94,
+        "agent": "DISPATCH",
+        "capa_id": null,
+        "created_at": "2026-02-21T05:30:00Z"
+    }
+]

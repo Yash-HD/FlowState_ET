@@ -1,0 +1,11 @@
+VIN,model,year,owner_name,owner_email,owner_phone,mileage_km,brake_wear_pct,oil_life_pct,battery_voltage,engine_temp_c,coolant_level_pct,tire_pressure_fl,tire_pressure_fr,tire_pressure_rl,tire_pressure_rr,dtc_codes,last_service_date,health_score,region,service_center
+VIN001MAHXUV700A,Mahindra XUV700,2023,Rahul Sharma,rahul@example.com,+91-9876543210,45200,32,48,12.1,98,78,32,31,33,32,P0301;P0420,2025-11-15,62,North,AutoCare Delhi
+VIN002MAHTHAR01B,Mahindra Thar,2024,Priya Patel,priya@example.com,+91-9876543211,18500,85,72,12.6,88,92,34,34,33,34,,2026-01-20,89,West,Mahindra Service Mumbai
+VIN003HEROXPLS01,Hero Xpulse 200,2023,Amit Kumar,amit@example.com,+91-9876543212,32100,45,35,12.3,95,65,28,28,28,28,P0171,2025-10-05,55,North,Hero Hub Jaipur
+VIN004MAHSCOR01C,Mahindra Scorpio-N,2022,Deepa Nair,deepa@example.com,+91-9876543213,67800,18,22,11.8,102,58,30,29,31,30,P0300;P0442;P0128,2025-08-22,38,South,AutoCare Chennai
+VIN005HEROSPLD01,Hero Splendor Plus,2024,Vikram Singh,vikram@example.com,+91-9876543214,12300,92,88,12.8,82,95,30,30,30,30,,2026-02-01,95,East,Hero Hub Kolkata
+VIN006MAHBOLR01D,Mahindra Bolero,2021,Sunita Devi,sunita@example.com,+91-9876543215,98200,15,15,11.5,105,45,28,27,29,28,P0301;P0420;P0128;P0171,2025-06-10,28,North,AutoCare Delhi
+VIN007HEROGLMR01,Hero Glamour,2023,Rajesh Verma,rajesh@example.com,+91-9876543216,28700,68,58,12.4,90,80,32,32,31,32,P0442,2025-12-18,72,West,Hero Hub Pune
+VIN008MAHXUV3001,Mahindra XUV300,2024,Ananya Gupta,ananya@example.com,+91-9876543217,8900,95,92,12.7,85,98,33,33,34,33,,2026-01-28,97,South,Mahindra Service Bangalore
+VIN009HEROXTRM01,Hero Xtreme 160R,2022,Kiran Reddy,kiran@example.com,+91-9876543218,41500,38,42,12.0,96,70,29,30,29,29,P0301,2025-09-30,58,South,Hero Hub Hyderabad
+VIN010MAHTHRR01E,Mahindra Thar ROXX,2025,Nikhil Joshi,nikhil@example.com,+91-9876543219,3200,98,95,12.9,80,99,35,35,35,35,,2026-02-15,99,West,Mahindra Service Mumbai

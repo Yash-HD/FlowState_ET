@@ -1,0 +1,38 @@
+SERVICE AND MAINTENANCE MANUAL
+VERSION: 2.1 (2026-02)
+
+1.0 LUBRICATION & ENGINE OIL
+1.1 All diesel variants require 5W-30 fully synthetic oil. 
+1.2 Oil change interval is every 10,000 km or 12 months, whichever comes first.
+1.3 Oil filter (Part #OF-99) must be replaced concurrently with every oil change.
+1.4 Standard oil capacity for the 2.2L mHawk engine is 6.0 Liters.
+
+2.0 BRAKING SYSTEM
+2.1 Front brake pads have a minimum safe thickness of 3.0mm. Replace immediately if below.
+2.2 Ceramic brake pads (Part #BP-CER-X7) are recommended for heavy usage.
+2.3 Brake fluid (DOT 4) should be flushed and replaced every 40,000 km or 24 months.
+2.4 Recommended torque specification for brake caliper bolts is 65 Nm.
+
+3.0 SUSPENSION & STEERING
+3.1 Check tire pressure (PSI) bi-weekly. Optimal cold tire pressure is 32 PSI for front and rear under normal load.
+3.2 Wheel alignment and balancing must be performed every 10,000 km.
+3.3 Power steering fluid (if applicable) should be checked at every service and replaced at 60,000 km.
+
+4.0 ELECTRICAL & BATTERY
+4.1 Expected battery voltage at rest is 12.4V to 12.7V. A voltage below 12.0V indicates a failing battery requiring replacement.
+4.2 Alternator charging output should be between 13.8V and 14.4V while the engine is running.
+4.3 Headlight bulbs (H7 Halogen or equivalent LED) should be replaced in pairs for consistent illumination.
+
+5.0 COOLING SYSTEM
+5.1 Engine coolant (OAT Premix) should be inspected every 10,000 km.
+5.2 Flush and replace the engine coolant every 80,000 km or 48 months.
+5.3 Normal operating engine temperature is between 85°C and 95°C. Temperatures exceeding 105°C indicate an overheating condition.
+
+6.0 TRANSMISSION
+6.1 Automatic transmission fluid (ATF-LV) replacement interval is 120,000 km under normal driving conditions.
+6.2 For severe driving conditions (towing, frequent hill climbing), replace ATF every 80,000 km.
+6.3 Manual transmission gear oil (75W-90) should be replaced every 60,000 km.
+
+7.0 GENERAL WARRANTY
+7.1 Standard powertrain warranty covers 3 years or 100,000 km, whichever comes first.
+7.2 Unauthorized modifications to the ECU or non-OEM part installations will void the primary warranty.

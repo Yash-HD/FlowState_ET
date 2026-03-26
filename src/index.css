@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+/* ============================================
+   ADS-EY Unified Design Tokens
+   Merged from vira-owner-co-pilot, 
+   service-ops-commander, manu_dashboard
+   ============================================ */
+
+@theme {
+  /* Primary */
+  --color-primary: #0d7ff2;
+  --color-primary-dark: #0b6bcb;
+  --color-primary-glow: rgba(13, 127, 242, 0.4);
+
+  /* Backgrounds */
+  --color-background-dark: #050505;
+  --color-background-light: #f5f7f8;
+  --color-surface-dark: #181b21;
+  --color-surface-light: #ffffff;
+  --color-surface: #111821;
+
+  /* Accents */
+  --color-accent-danger: #ef4444;
+  --color-accent-red: #E31837;
+  --color-accent-warning: #f59e0b;
+  --color-accent-amber: #ffb020;
+  --color-accent-success: #10b981;
+  --color-accent-info: #06b6d4;
+
+  /* Glass */
+  --color-glass: rgba(17, 24, 33, 0.65);
+  --color-glass-border: rgba(255, 255, 255, 0.1);
+  --color-border-dark: rgba(255, 255, 255, 0.1);
+
+  /* Typography */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Noto Sans", sans-serif;
+  --font-mono: "Space Grotesk", monospace;
+
+  /* Shadows */
+  --shadow-neon: 0 0 15px rgba(13, 127, 242, 0.5), 0 0 30px rgba(13, 127, 242, 0.3);
+}
+
+/* ============================================
+   Glass Panel Utility
+   ============================================ */
+.glass-panel {
+  background: rgba(24, 27, 33, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ============================================
+   Material Symbols Config
+   ============================================ */
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+  font-size: 24px;
+  line-height: 1;
+  display: inline-block;
+}
+
+/* ============================================
+   Custom Scrollbar
+   ============================================ */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #181b21;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ============================================
+   Animations
+   ============================================ */
+.map-overlay-point {
+  animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+.pulse-marker {
+  animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.33); opacity: 1; }
+  80%, 100% { transform: scale(1.5); opacity: 0; }
+}
+
+.map-line {
+  stroke-dasharray: 10;
+  animation: dash 3s linear infinite;
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+
+/* VIRA Orb Animation */
+@keyframes orb-pulse {
+  0%, 100% { 
+    box-shadow: 0 0 20px rgba(13, 127, 242, 0.3), 0 0 40px rgba(13, 127, 242, 0.15);
+    transform: scale(1);
+  }
+  50% { 
+    box-shadow: 0 0 30px rgba(13, 127, 242, 0.5), 0 0 60px rgba(13, 127, 242, 0.25);
+    transform: scale(1.05);
+  }
+}
+
+.vira-orb {
+  animation: orb-pulse 3s ease-in-out infinite;
+}
+
+.vira-orb-active {
+  animation: orb-pulse 1s ease-in-out infinite;
+}
+
+/* Gradient backgrounds */
+.bg-gradient-radial {
+  background: radial-gradient(var(--tw-gradient-stops));
+}
+
+/* ============================================
+   Global Base Styles
+   ============================================ */
+body {
+  background-color: #050505;
+  color: #e2e8f0;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}

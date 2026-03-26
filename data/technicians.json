@@ -1,0 +1,74 @@
+[
+    {
+        "id": "TECH-001",
+        "name": "Arun Mehta",
+        "specialization": "Engine & Powertrain",
+        "certification": "Mahindra Certified Master Tech",
+        "experience_years": 12,
+        "status": "available",
+        "current_job": null,
+        "service_center": "AutoCare Delhi",
+        "rating": 4.8,
+        "jobs_completed_today": 2
+    },
+    {
+        "id": "TECH-002",
+        "name": "Sanjay Patil",
+        "specialization": "Electrical & Diagnostics",
+        "certification": "OBD-II Advanced Diagnostics",
+        "experience_years": 8,
+        "status": "busy",
+        "current_job": "APT-003",
+        "service_center": "AutoCare Delhi",
+        "rating": 4.6,
+        "jobs_completed_today": 1
+    },
+    {
+        "id": "TECH-003",
+        "name": "Meera Krishnan",
+        "specialization": "Brakes & Suspension",
+        "certification": "Global Friction Certified",
+        "experience_years": 6,
+        "status": "available",
+        "current_job": null,
+        "service_center": "AutoCare Chennai",
+        "rating": 4.9,
+        "jobs_completed_today": 3
+    },
+    {
+        "id": "TECH-004",
+        "name": "Ravi Shankar",
+        "specialization": "Full Vehicle Diagnostics",
+        "certification": "Mahindra & Hero Dual Certified",
+        "experience_years": 15,
+        "status": "busy",
+        "current_job": "APT-002",
+        "service_center": "AutoCare Chennai",
+        "rating": 4.9,
+        "jobs_completed_today": 1
+    },
+    {
+        "id": "TECH-005",
+        "name": "Pooja Sharma",
+        "specialization": "Two-Wheeler Specialist",
+        "certification": "Hero Certified Technician",
+        "experience_years": 5,
+        "status": "available",
+        "current_job": null,
+        "service_center": "Hero Hub Jaipur",
+        "rating": 4.7,
+        "jobs_completed_today": 4
+    },
+    {
+        "id": "TECH-006",
+        "name": "Dinesh Babu",
+        "specialization": "Two-Wheeler & Chain Drive",
+        "certification": "Hero Advanced Technician",
+        "experience_years": 7,
+        "status": "available",
+        "current_job": null,
+        "service_center": "Hero Hub Hyderabad",
+        "rating": 4.5,
+        "jobs_completed_today": 2
+    }
+]

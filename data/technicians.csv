@@ -1,0 +1,7 @@
+id,name,specialization,certification,experience_years,status,current_job,service_center,rating,jobs_completed_today
+TECH-001,Arun Mehta,Engine & Powertrain,Mahindra Certified Master Tech,12,available,,AutoCare Delhi,4.8,2
+TECH-002,Sanjay Patil,Electrical & Diagnostics,OBD-II Advanced Diagnostics,8,busy,APT-003,AutoCare Delhi,4.6,1
+TECH-003,Meera Krishnan,Brakes & Suspension,Global Friction Certified,6,available,,AutoCare Chennai,4.9,3
+TECH-004,Ravi Shankar,Full Vehicle Diagnostics,Mahindra & Hero Dual Certified,15,busy,APT-002,AutoCare Chennai,4.9,1
+TECH-005,Pooja Sharma,Two-Wheeler Specialist,Hero Certified Technician,5,available,,Hero Hub Jaipur,4.7,4
+TECH-006,Dinesh Babu,Two-Wheeler & Chain Drive,Hero Advanced Technician,7,available,,Hero Hub Hyderabad,4.5,2

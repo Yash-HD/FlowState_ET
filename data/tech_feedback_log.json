@@ -1,0 +1,79 @@
+[
+    {
+        "appointment_id": "BAY02-TEST",
+        "rating": 1,
+        "comment": "Oil change prediction was accurate \u2014 correct filter and specs.",
+        "job_context": {
+            "vehicle": "Splendor+",
+            "status": "Done",
+            "bay": "Bay 02"
+        },
+        "timestamp": "2026-02-22T18:14:00.018211Z"
+    },
+    {
+        "appointment_id": "unknown",
+        "rating": 1,
+        "comment": "",
+        "job_context": {
+            "vehicle": "Splendor+",
+            "status": "Done \u2014 Oil Change",
+            "bay": "Bay 02"
+        },
+        "timestamp": "2026-02-22T19:01:43.018488Z"
+    },
+    {
+        "appointment_id": "unknown",
+        "rating": 1,
+        "comment": "",
+        "job_context": {
+            "vehicle": "Splendor+",
+            "status": "Done \u2014 Oil Change",
+            "bay": "Bay 02"
+        },
+        "timestamp": "2026-02-23T03:53:22.473026Z"
+    },
+    {
+        "appointment_id": "APT-SYNC-001",
+        "rating": 1,
+        "comment": "Great prediction!",
+        "job_context": {
+            "vehicle": null,
+            "status": null,
+            "bay": null
+        },
+        "timestamp": "2026-02-24T04:42:50.892877Z"
+    },
+    {
+        "appointment_id": "APT-4A73AF3E",
+        "rating": 1,
+        "comment": "the prediction was accurate thank you",
+        "job_context": {
+            "vehicle": "XUV700",
+            "status": "Incoming \u2014 Schedule an immediate inspection of the cooling system to identify any leaks or blockages",
+            "bay": "Bay 04"
+        },
+        "timestamp": "2026-02-24T10:03:30.370997Z"
+    },
+    {
+        "appointment_id": "APT-9E697B39",
+        "rating": 1,
+        "comment": "service prediction was accurate",
+        "job_context": {
+            "vehicle": "XUV700",
+            "status": "Incoming \u2014 Schedule an immediate oil change with synthetic oil",
+            "bay": "Bay 04"
+        },
+        "timestamp": "2026-02-24T15:48:45.323688Z"
+    },
+    {
+        "appointment_id": "APT-002",
+        "rating": 1,
+        "comment": "yes  service prediction was accurate",
+        "job_context": {
+            "vehicle": "XUV700",
+            "status": "In Progress",
+            "bay": "Bay 01"
+        },
+        "timestamp": "2026-03-14T14:03:19.525346Z"
+    }
+]

@@ -1,0 +1,189 @@
+[
+  {
+    "id": "AUD-0001",
+    "timestamp": "2026-02-21T17:14:44.332231Z",
+    "agent": "SENTINEL",
+    "action": "test_access",
+    "role": "owner",
+    "vin": null,
+    "outcome": "allowed",
+    "details": {
+      "resource": "vehicles",
+      "permission_level": "own_only"
+    }
+  },
+  {
+    "id": "AUD-0002",
+    "timestamp": "2026-02-21T17:14:44.332522Z",
+    "agent": "SENTINEL",
+    "action": "test_access",
+    "role": "owner",
+    "vin": null,
+    "outcome": "blocked",
+    "details": {
+      "resource": "fleet",
+      "permission_level": "none"
+    }
+  },
+  {
+    "id": "AUD-0003",
+    "timestamp": "2026-02-21T17:14:44.332635Z",
+    "agent": "SENTINEL",
+    "action": "test_access",
+    "role": "manufacturer",
+    "vin": null,
+    "outcome": "allowed",
+    "details": {
+      "resource": "fleet",
+      "permission_level": "full"
+    }
+  },
+  {
+    "id": "AUD-0004",
+    "timestamp": "2026-02-21T17:40:33.826789Z",
+    "agent": "SENTINEL",
+    "action": "nexus_run",
+    "role": "owner",
+    "vin": "VIN004MAHSCOR01C",
+    "outcome": "allowed",
+    "details": {
+      "resource": "vehicles",
+      "permission_level": "own_only"
+    }
+  },
+  {
+    "id": "AUD-0005",
+    "timestamp": "2026-02-21T17:40:33.827875Z",
+    "agent": "NEXUS",
+    "action": "severity_classification",
+    "role": "owner",
+    "vin": "VIN004MAHSCOR01C",
+    "outcome": "success",
+    "details": {
+      "severity": "CRITICAL",
+      "score": 100
+    }
+  },
+  {
+    "id": "AUD-0006",
+    "timestamp": "2026-02-21T17:40:33.828590Z",
+    "agent": "COGNOS",
+    "action": "dual_brain_diagnosis",
+    "role": "owner",
+    "vin": "VIN004MAHSCOR01C",
+    "outcome": "success",
+    "details": {
+      "fused_severity": "CRITICAL"
+    }
+  },
+  {
+    "id": "AUD-0007",
+    "timestamp": "2026-02-21T17:40:33.828988Z",
+    "agent": "NEXUS",
+    "action": "human_approval_gate",
+    "role": "owner",
+    "vin": "VIN004MAHSCOR01C",
+    "outcome": "success",
+    "details": {
+      "severity": "CRITICAL",
+      "auto_approved": true,
+      "reason": "Demo mode \u2014 auto-approved"
+    }
+  },
+  {
+    "id": "AUD-0008",
+    "timestamp": "2026-02-21T17:40:33.829461Z",
+    "agent": "VIRA",
+    "action": "owner_response",
+    "role": "owner",
+    "vin": "VIN004MAHSCOR01C",
+    "outcome": "success",
+    "details": {
+      "powered_by": "rule_fallback"
+    }
+  },
+  {
+    "id": "AUD-0009",
+    "timestamp": "2026-02-21T17:40:33.830260Z",
+    "agent": "COMMANDER",
+    "action": "schedule_review",
+    "role": "owner",
+    "vin": "VIN004MAHSCOR01C",
+    "outcome": "success",
+    "details": {}
+  },
+  {
+    "id": "AUD-0010",
+    "timestamp": "2026-02-22T12:10:12.487664Z",
+    "agent": "SENTINEL",
+    "action": "nexus_run",
+    "role": "owner",
+    "vin": "VIN001MAHXUV700A",
+    "outcome": "allowed",
+    "details": {
+      "resource": "vehicles",
+      "permission_level": "own_only"
+    }
+  },
+  {
+    "id": "AUD-0011",
+    "timestamp": "2026-02-22T12:10:12.489513Z",
+    "agent": "NEXUS",
+    "action": "severity_classification",
+    "role": "owner",
+    "vin": "VIN001MAHXUV700A",
+    "outcome": "success",
+    "details": {
+      "severity": "HIGH",
+      "score": 55
+    }
+  },
+  {
+    "id": "AUD-0012",
+    "timestamp": "2026-02-22T12:10:24.851668Z",
+    "agent": "COGNOS",
+    "action": "dual_brain_diagnosis",
+    "role": "owner",
+    "vin": "VIN001MAHXUV700A",
+    "outcome": "success",
+    "details": {
+      "fused_severity": "HIGH"
+    }
+  },
+  {
+    "id": "AUD-0013",
+    "timestamp": "2026-02-22T12:10:24.857037Z",
+    "agent": "NEXUS",
+    "action": "human_approval_gate",
+    "role": "owner",
+    "vin": "VIN001MAHXUV700A",
+    "outcome": "success",
+    "details": {
+      "severity": "HIGH",
+      "auto_approved": true,
+      "reason": "Demo mode \u2014 auto-approved"
+    }
+  },
+  {
+    "id": "AUD-0014",
+    "timestamp": "2026-02-22T12:10:50.003023Z",
+    "agent": "VIRA",
+    "action": "owner_response",
+    "role": "owner",
+    "vin": "VIN001MAHXUV700A",
+    "outcome": "success",
+    "details": {
+      "powered_by": "gemini"
+    }
+  },
+  {
+    "id": "AUD-0015",
+    "timestamp": "2026-02-22T12:10:50.007133Z",
+    "agent": "COMMANDER",
+    "action": "schedule_review",
+    "role": "owner",
+    "vin": "VIN001MAHXUV700A",
+    "outcome": "success",
+    "details": {}
+  }
+]

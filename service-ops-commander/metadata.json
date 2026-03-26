@@ -1,0 +1,5 @@
+{
+  "name": "Service Ops Commander",
+  "description": "A comprehensive service operations dashboard for vehicle service centers, featuring live bay tracking, inventory forecasting, and technician management.",
+  "requestFramePermissions": []
+}

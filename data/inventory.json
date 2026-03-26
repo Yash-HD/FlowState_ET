@@ -1,0 +1,187 @@
+[
+    {
+        "id": "PART-001",
+        "name": "Ignition Coil Pack",
+        "sku": "ENG-ICP-M01",
+        "category": "Engine",
+        "compatible_models": [
+            "Mahindra XUV700",
+            "Mahindra Scorpio-N",
+            "Mahindra XUV300"
+        ],
+        "stock_level": 8,
+        "min_stock": 5,
+        "max_stock": 25,
+        "unit_cost": 3200,
+        "supplier": "Apex Precision Ltd.",
+        "status": "healthy",
+        "region": "North"
+    },
+    {
+        "id": "PART-002",
+        "name": "O2 Sensor (Lambda)",
+        "sku": "EXH-O2S-U01",
+        "category": "Exhaust",
+        "compatible_models": [
+            "Mahindra XUV700",
+            "Mahindra Scorpio-N",
+            "Mahindra Bolero"
+        ],
+        "stock_level": 3,
+        "min_stock": 5,
+        "max_stock": 20,
+        "unit_cost": 4500,
+        "supplier": "TechStar Electronics",
+        "status": "low",
+        "region": "North"
+    },
+    {
+        "id": "PART-003",
+        "name": "Brake Pad Set (Front)",
+        "sku": "BRK-FPD-M01",
+        "category": "Brakes",
+        "compatible_models": [
+            "Mahindra XUV700",
+            "Mahindra Scorpio-N",
+            "Mahindra Thar",
+            "Mahindra Bolero"
+        ],
+        "stock_level": 15,
+        "min_stock": 10,
+        "max_stock": 40,
+        "unit_cost": 2800,
+        "supplier": "Global Friction",
+        "status": "healthy",
+        "region": "All"
+    },
+    {
+        "id": "PART-004",
+        "name": "Radiator Assembly Type-C",
+        "sku": "RAD-C-2024",
+        "category": "Cooling",
+        "compatible_models": [
+            "Mahindra XUV700",
+            "Mahindra Scorpio-N"
+        ],
+        "stock_level": 2,
+        "min_stock": 4,
+        "max_stock": 15,
+        "unit_cost": 12500,
+        "supplier": "Apex Precision Ltd.",
+        "status": "critical",
+        "region": "North"
+    },
+    {
+        "id": "PART-005",
+        "name": "Coolant Thermostat",
+        "sku": "CLN-THR-U01",
+        "category": "Cooling",
+        "compatible_models": [
+            "Mahindra XUV700",
+            "Mahindra Scorpio-N",
+            "Mahindra Bolero",
+            "Mahindra Thar"
+        ],
+        "stock_level": 6,
+        "min_stock": 5,
+        "max_stock": 20,
+        "unit_cost": 1800,
+        "supplier": "Apex Precision Ltd.",
+        "status": "healthy",
+        "region": "All"
+    },
+    {
+        "id": "PART-006",
+        "name": "Engine Oil 5L (Synthetic)",
+        "sku": "OIL-SYN-5L",
+        "category": "Fluids",
+        "compatible_models": [
+            "Mahindra XUV700",
+            "Mahindra Scorpio-N",
+            "Mahindra Thar",
+            "Mahindra Bolero",
+            "Mahindra XUV300",
+            "Mahindra Thar ROXX"
+        ],
+        "stock_level": 42,
+        "min_stock": 20,
+        "max_stock": 100,
+        "unit_cost": 2200,
+        "supplier": "Castrol India",
+        "status": "healthy",
+        "region": "All"
+    },
+    {
+        "id": "PART-007",
+        "name": "Engine Oil 1L (Mineral)",
+        "sku": "OIL-MIN-1L",
+        "category": "Fluids",
+        "compatible_models": [
+            "Hero Xpulse 200",
+            "Hero Splendor Plus",
+            "Hero Glamour",
+            "Hero Xtreme 160R"
+        ],
+        "stock_level": 55,
+        "min_stock": 30,
+        "max_stock": 120,
+        "unit_cost": 450,
+        "supplier": "Castrol India",
+        "status": "healthy",
+        "region": "All"
+    },
+    {
+        "id": "PART-008",
+        "name": "EVAP Canister",
+        "sku": "EMI-EVP-M01",
+        "category": "Emissions",
+        "compatible_models": [
+            "Mahindra Scorpio-N",
+            "Mahindra XUV700"
+        ],
+        "stock_level": 1,
+        "min_stock": 3,
+        "max_stock": 10,
+        "unit_cost": 5600,
+        "supplier": "TechStar Electronics",
+        "status": "critical",
+        "region": "South"
+    },
+    {
+        "id": "PART-009",
+        "name": "Chain & Sprocket Kit",
+        "sku": "DRV-CSK-H01",
+        "category": "Drivetrain",
+        "compatible_models": [
+            "Hero Xpulse 200",
+            "Hero Xtreme 160R",
+            "Hero Glamour"
+        ],
+        "stock_level": 12,
+        "min_stock": 8,
+        "max_stock": 30,
+        "unit_cost": 1600,
+        "supplier": "Global Friction",
+        "status": "healthy",
+        "region": "All"
+    },
+    {
+        "id": "PART-010",
+        "name": "Battery 12V 45Ah",
+        "sku": "ELC-BAT-45A",
+        "category": "Electrical",
+        "compatible_models": [
+            "Mahindra XUV700",
+            "Mahindra Scorpio-N",
+            "Mahindra Thar",
+            "Mahindra Bolero"
+        ],
+        "stock_level": 4,
+        "min_stock": 5,
+        "max_stock": 20,
+        "unit_cost": 6800,
+        "supplier": "Exide Industries",
+        "status": "low",
+        "region": "All"
+    }
+]

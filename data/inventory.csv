@@ -1,0 +1,21 @@
+id,name,sku,category,compatible_models,stock_level,min_stock,max_stock,unit_cost,supplier,status,region
+PART-001,Ignition Coil Pack,ENG-ICP-M01,Engine,"Mahindra XUV700|Mahindra Scorpio-N|Mahindra XUV300",8,5,25,3200,Apex Precision Ltd.,healthy,North
+PART-002,O2 Sensor (Lambda),EXH-O2S-U01,Exhaust,"Mahindra XUV700|Mahindra Scorpio-N|Mahindra Bolero",3,5,20,4500,TechStar Electronics,low,North
+PART-003,Brake Pad Set (Front),BRK-FPD-M01,Brakes,"Mahindra XUV700|Mahindra Scorpio-N|Mahindra Thar|Mahindra Bolero",15,10,40,2800,Global Friction,healthy,All
+PART-004,Radiator Assembly Type-C,RAD-C-2024,Cooling,"Mahindra XUV700|Mahindra Scorpio-N",2,4,15,12500,Apex Precision Ltd.,critical,North
+PART-005,Coolant Thermostat,CLN-THR-U01,Cooling,"Mahindra XUV700|Mahindra Scorpio-N|Mahindra Bolero|Mahindra Thar",6,5,20,1800,Apex Precision Ltd.,healthy,All
+PART-006,Engine Oil 5L (Synthetic),OIL-SYN-5L,Fluids,"Mahindra XUV700|Mahindra Scorpio-N|Mahindra Thar|Mahindra Bolero|Mahindra XUV300|Mahindra Thar ROXX",42,20,100,2200,Castrol India,healthy,All
+PART-007,Engine Oil 1L (Mineral),OIL-MIN-1L,Fluids,"Hero Xpulse 200|Hero Splendor Plus|Hero Glamour|Hero Xtreme 160R",55,30,120,450,Castrol India,healthy,All
+PART-008,EVAP Canister,EMI-EVP-M01,Emissions,"Mahindra Scorpio-N|Mahindra XUV700",1,3,10,5600,TechStar Electronics,critical,South
+PART-009,Chain & Sprocket Kit,DRV-CSK-H01,Drivetrain,"Hero Xpulse 200|Hero Xtreme 160R|Hero Glamour",12,8,30,1600,Global Friction,healthy,All
+PART-010,Battery 12V 45Ah,ELC-BAT-45A,Electrical,"Mahindra XUV700|Mahindra Scorpio-N|Mahindra Thar|Mahindra Bolero",4,5,20,6800,Exide Industries,low,All
+PART-011,Air Filter Element,ENG-AFE-M02,Engine,"Mahindra XUV700|Mahindra Scorpio-N|Mahindra Thar",18,10,50,850,Mann Filter India,healthy,All
+PART-012,Cabin Air Filter,ENG-CAF-U01,HVAC,"Mahindra XUV700|Mahindra Scorpio-N|Mahindra XUV300",22,10,40,650,Mann Filter India,healthy,All
+PART-013,Spark Plug (Iridium),ENG-SPK-I01,Engine,"Mahindra XUV700|Mahindra XUV300",10,8,30,480,NGK India,healthy,All
+PART-014,Brake Pad Set (Rear),BRK-RPD-M01,Brakes,"Mahindra XUV700|Mahindra Scorpio-N|Mahindra Thar",7,10,40,2600,Global Friction,low,All
+PART-015,Suspension Shock Absorber (Front),SUS-FSA-M01,Suspension,"Mahindra Thar|Mahindra Scorpio-N",3,4,12,8500,Monroe India,low,North
+PART-016,Clutch Plate Assembly,DRV-CPA-H01,Drivetrain,"Hero Splendor Plus|Hero Glamour|Hero Xpulse 200",20,12,50,1200,Valeo India,healthy,All
+PART-017,Headlamp Assembly (LED),ELC-HLA-M01,Electrical,"Mahindra XUV700",2,3,8,15800,Lumax Industries,critical,West
+PART-018,Wiper Blade Set,BDY-WBS-U01,Body,"Mahindra XUV700|Mahindra Scorpio-N|Mahindra Thar|Mahindra Bolero",30,15,60,550,Bosch India,healthy,All
+PART-019,Timing Belt Kit,ENG-TBK-M01,Engine,"Mahindra Scorpio-N|Mahindra Bolero",5,4,15,3800,Gates India,healthy,North
+PART-020,Alternator 12V,ELC-ALT-M01,Electrical,"Mahindra XUV700|Mahindra Scorpio-N|Mahindra Thar",3,3,10,9200,Bosch India,low,All
